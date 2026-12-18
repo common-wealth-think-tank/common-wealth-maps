@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/map.schema.json",
+  "schemaVersion": 1,
+  "type": "narrative",
+  "title": "New narrative",
+  "basemap": "mapbox://styles/sophiemonkcw/cmx75jzs800f101s80v80eo0g",
+  "panel": "overlay",
+  "view": { "center": [0, 30], "zoom": 1.5, "projection": "mercator" },
+  "sources": {},
+  "layers": [],
+  "steps": [{ "id": "intro", "title": "Introduction", "body": "", "camera": { "center": [0, 30], "zoom": 1.5 } }]
+}

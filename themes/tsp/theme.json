@@ -1,0 +1,15 @@
+{
+  "name": "Transition Security Project",
+  "colors": {
+    "black": "#000000",
+    "dark-grey": "#262626",
+    "mid-grey": "#737373",
+    "light-grey": "#F5F5F4",
+    "stone": "#E7E5E4",
+    "teal": "#7AC3C1",
+    "blue": "#388DFF",
+    "green": "#8CFFA7",
+    "orange": "#FF9931",
+    "sand": "#BEAA8F"
+  }
+}

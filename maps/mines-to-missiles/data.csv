@@ -1,0 +1,83 @@
+Company,y,x,Project Name,Project Location,Location Accurary,Status (categories),Mineral / Material (categories),Project Type (list),Sources
+5N Plus Semiconductors LLC,37.037075,113.55838,5N+ St. George Facility,"St. George, Utah",Geolocated,Operating,Germanium,Processing/Refining,
+"6k Additive, LLC",40.413193,-80.478159,6K Additive Global Manufacturing Center,"Burgettstown, Pennsylvaia",Geolocated,Operating,"Titanium, Nickel, Tungsten, Niobium",Processing/Refining,
+Alaska Range Resources,61.972141,-152.783353,Estelle Project: Stibnite mine and Whiskey Bravo front-end processing site,"Stibium, Alaska",General Area,Preliminary,Antimony trisulfide,"Mining Site, Processing/Refining",
+Alaska Range Resources,61.285933,-149.950995,Estelle antimony pilot processing plant: Port MacKenzie beneficiation plant and refinery),"Port MacKenzie, Alaska",General Area,Construction,Antimony trisulfide,Processing/Refining,
+"Albemarle US, Inc.
+",35.224391,-81.34964,"King's Mountain Lithium Mine Restoration
+","Kings Mountain, North Carolina
+",Geolocated,Operating,Lithium,Mining Site,
+Arconic Davenport LLC,41.53647,-90.46814,Arconic Davenport Works,"Davenport, Iowa",Geolocated,Operating ,Aluminum,Processing/Refining,
+Ares Strategic Mining Inc.,39.717628,-113.214035,Lost Sheep Mine,"Spor Mountain, Juab County, Utah",General Area,,Fluorspar (acid-grade / acidspar),"Mining Site, Processing/Refining",
+Doe Run Resources Corporation,37.708923,-91.123536,Doe Run Technology Center,"Viburnum, Missouri",Geolocated,Preliminary,"Cobalt, Nickel",Processing/Refining,
+E-VAC Magnetics,33.855947,-80.316287,Project Eagle: a rare earth permanent magnet manufacturing plant,"Sumter, South Carolina",Geolocated,Operating ,Rare Earths,Production/Manufacturing,
+Electra Battery Materials Corp,47.406368,-79.622477,"Ontario Cobalt Refinery / Temiskaming Refinery
+","Temiskaming Shores, Ontario, Canada",Geolocated,"Construction, Reactivated",Cobalt,Processing/Refining,
+Atlantic Alumina Company LLC (Atalco),30.061759,-90.666655,Atalco Gramercy Refinery,"Gramercy, Louisiana",Geolocated,"Construction, Operating , Operating , Operating ","Gallium, Alumina",Processing/Refining,
+"ElementUS Minerals, LLC",30.50423,-97.799651,"The Critical Resource Accelerator (CRA)
+","Cedar Park, Texas",Geolocated,Operating ,"Gallium, Scandium",Research,
+"ElementUS Minerals, LLC",30.057296,-90.655854,ElementUSA Gramercy Demonstration Facility,"Gramercy, Louisiana
+",Geolocated,Preliminary,"Gallium, Scandium",Processing/Refining,
+"Elk Creek Resources Corp., a subsidiary of NioCorp Developments Ltd. (NioCorp)",40.268004,-96.186508,Elk Creek Critical Minerals Project,"Elk Creek, Nebraska ",General Area,Preliminary,"Scandium, Niobium, Titanium",Mining Site,
+Fireweed Metals Corp.,63.176309,-130.202816,Mactung Tungsten Project ,"Mactung, Yukon, Canada",General Area,Preliminary,Tungsten,Mining Site,
+Fortune Minerals Limited,53.765289,-113.157735,NICO Project ,"Lamont, Alberta, Canada",General Area,Preliminary,"Cobalt, Gold, Copper, Bismuth",Processing/Refining,
+Fortune Minerals Limited,63.467223,-116.66206,NICO Project,"Whati, Northwest Territories, Canada",General Area,Preliminary,"Cobalt, Gold, Copper, Bismuth",Mining Site,
+"Global Advanced Metals USA (GAM)
+",40.343024,-75.613882,Boyertown Facility ,"Boyertown, Pennsylvania",Geolocated,Operating ,Niobium,Processing/Refining,
+"Golden Metal Resources LLC [Guardian Metal Resources]
+",38.372633,-117.983214,Pilot Mountain,"Mina, Nevada
+",Indicative,Preliminary,Tungsten,Mining Site,
+"Graphite One, Inc.
+",65.030517,-165.760725,"Graphite Creek 
+","Nome, Alaska",Indicative,Preliminary,Graphite,Mining Site,
+Inventus Power,41.697348,-88.01217,Inventus Power Woodridge Manufacturing Facility,"Woodridge, Illinois",Geolocated,Operating ,,Production/Manufacturing,
+IperionX Limited,36.675566,-78.941058,IperionX Titanium Manufacturing Campus,"South Boston, Virginia",Geolocated,Operating ,"Titanium, Zircon, Rare Earths",Processing/Refining,
+IperionX Limited,36.675566,-78.941058,,"South Boston, Virginia",Geolocated,Operating ,"Rare Earths, Titanium, Zircon",Processing/Refining,
+IperionX Limited,36.168875,-88.18017,Titan Critical Minerals Project,Tennessee,General Area,Preliminary,"Titanium, Zircon, Rare Earths",Mining Site,
+Jervois Mining Ltd,45.13963,-114.352082,Expansion of Idaho Cobalt Mine,"Salmon, Idaho",Geolocated,"Suspended, Preliminary",Cobalt,Processing/Refining,
+"Korea Zinc [wholly owned subsidary Crucible Metals, LLC]",36.191938,-85.936374,Project Crucible,"Clarksville, Tennessee",General Area,Preliminary,"Zinc, Copper, Lead",Processing/Refining,
+Lattice Materials [subsidary of The Partner Companies (TPC)],45.732959,-111.087086,Lattice Materials Advanced Optics Manufacturing Facility,"Bozeman, Montana",Reported,Construction,"Germanium, Silicon",Processing/Refining,
+Leidos Holdings Inc.,38.959071,-77.355641,Leidos Holdings Inc.,Based in Virginia,Reported,,,Research,
+Lithium Nevada Corp.,41.918464,-117.81239,Thacker Pass Mine,"McDermitt Caldera, Nevada",General Area,Preliminary,Lithium,Mining Site,
+Lomiko Metals Inc. ,46.045502,-74.984482,La Loutre natural flake graphite project,Petite-Nation region of Quebec,Geolocated,Preliminary,Graphite,"Mining Site, Processing/Refining",
+,,,,,,,,,
+,,,,,,,,,
+Materion Brush Inc. [formerly Brush Wellman] i,41.489715,-83.217959,Materion Brush Beryllium & Composites / Elmore facility,"Elmore, Ohio",Geolocated,"Reactivated, Operating",Beryllium,Processing/Refining,
+MP Materials ,35.47776,-115.531664,Mountain Pass Mine,"Mountain Pass, California",Geolocated,Operating ,Rare Earths,"Mining Site, Processing/Refining",MERGED
+MP Materials ,33.053426,-97.271277,MP Materials 10X,"Northlake, Texas",Reported,Construction,Rare Earths,Production/Manufacturing,
+MP Materials ,32.983546,-97.249718,Independence,"Fort Worth, Texas",Geolocated,"Construction, Operating ",Rare Earths,Production/Manufacturing,
+Nano One Materials Corp,45.372898,-73.524195,Candiac Facilities,"Candiac, Quebec",Reported,Operating,"Lithium, Phosphate, Iron, Cathodes",Production/Manufacturing,
+Nano One Materials Corp,49.251356,-122.913631,Burnaby Facilities,"Burnaby, BC",Reported,Operating,"Lithium, Phosphate, Iron, Cathodes",Production/Manufacturing,
+"Nathan Trotter & Co., Inc. (Nathan Trotter)",39.97659,-75.88816,Tin Ridge ,"Coatesville, Pennsylvania",Geolocated,"Operating , Construction",Tin,Processing/Refining,
+Northcliff Resources,46.357508,-67.040975,Sisson project,"Stanley, New Brunswick, Canada",Indicative,Preliminary,"Molybdenum, Tungsten",Mining Site,
+"Noveon Magnetics INC [previously ""Urban Mining Company""]",29.839509,-97.959448,San Marcos Facility,"San Marcos, Texas",Geolocated,,Rare Earths,Production/Manufacturing,
+"Perpetua Resources Idaho, Inc.
+",45.377686,-115.513179,Stibnite Mine,"Valley County, Idaho",Reported,,Antimony,Mining Site,
+Physical Sciences Inc. and Winner Water Services (WWS),41.243313,-80.503996,REE Coal Ash Demonstration Pilot Plant,"Sharon, Pennsylvania",Reported,,Rare Earths,Processing/Refining,
+Physical Sciences Inc.,33.655523,-87.205171,REE Coal Ash Demonstration,"Wilsonville, Alabama",General Area,Construction,Rare Earths,Processing/Refining,
+PolyPlus Battery Company,37.860409,-122.295425,Lithium Sea Water Batteries,"Berkeley, California",Reported,Operating ,Lithium,Production/Manufacturing,
+Rare Earth Salts LLC,40.320439,-96.752932,Rare Earth Salts' Beatrice facility / Beatrice facility ,"Beatrice, Nebraska",Reported,Operating ,Rare Earths,Processing/Refining,
+REEcycle (Rare Resource Recycling Inc),34.582559,-97.958627,REEcycle Demonstration Plant,"Duncan, Oklahoma",Reported,Construction,Rare Earths,Processing/Refining,
+"ReElement Technologies (""ReElement"") ",39.965627,-86.008927,Marion Advanced Technology Center,"Fishers, Indiana / Marion, Indiana",Placeholder,Operating ,"Rare Earths, Lithium","Processing/Refining, Production/Manufacturing",
+"Selmet, Inc., a Consolidated Precision Products company",44.569752,-123.059359,,"Albany, Oregon",Geolocated,Operating ,Titanium,Processing/Refining,
+South Star Battery Metals Corporation (South Star),32.968969,-86.031936,,"Coosa County, Alabama",General Area,Preliminary,Graphite,"Mining Site, Processing/Refining",
+"South32 Hermosa Inc.
+",31.464116,-110.722246,Hermosa Project,"Patagonia, Arizona",Geolocated,Preliminary,Manganese,Mining Site,
+"Talon Nickel (USA) LLC
+",46.67345,-93.126768,Tamarack Project,"Tamarack, Minnesota",Geolocated,Preliminary,Nickel,Mining Site,
+TDA Magnetics LLC,33.86809,-118.241779,"NdFeB Sintered Materials and/or NdFeB Permanent Magnets Supply Chain Study and Inventory Demonstration
+","Rancho Dominguez, California",Placeholder,,Rare Earths,"Research, Production/Manufacturing",
+Trilogy Metals Inc.,67.082025,-157.853337,Upper Kobuk Mineral Projects (UKMP) / Ambler Road Project,Alaska’s Ambler Mining District,Placeholder,,"Copper, Cobalt, Gold, Zinc, Silver, Germanium",Mining Site,
+Ucore Rare Metals Inc.,31.311359,-92.444797,Strategic Metals Complex - RapidSX facility,"Alexandria, Louisiana",Placeholder,Construction,Rare Earths,Processing/Refining,
+Ucore Rare Metals Inc.,44.232676,-76.494079,Securing Rare Earth,"Kingston, ON, Canada",Placeholder,,Rare Earths,,
+Umicore Optical Materials USA,36.95462,-94.787745,Domestic Recycling and Production of Germanium for Domestic Applications,"Quapaw, Oklahoma",Placeholder,,,,
+"Vulcan Elements (""Vulcan"") ",35.38212,-78.548757,Vulcan Magnet Manufacturing,"Benson, North Carolina",Placeholder,,,Production/Manufacturing,
+West Virginia University (WVU),39.629019,-79.95399,Demonstration Scale Recovery of REEs from Acid Mine Drainage (AMD),"Morgantown, West Virginia",Placeholder,,,,
+Winner Water Services,41.23395,-80.493663,Recovering REEs from Coal Ash Demonstration,"Sharon, Pennsylvania",Placeholder,,Rare Earths,,
+Winner Water Services,33.234577,-86.48338,Recovering REEs from Coal Ash Demonstration,"Wilsonville, Alabama",Placeholder,,Rare Earths,,
+Global Investment and Economic Security (IBP),,,Foreign Ownership Control & Influence Analysis Support for Critical Minerals Projects,"Washington, District of Columbia",,,,Research,
+"U.S. Antimony Corporation (USAC)
+",64.84007,-147.720059,Domestic Antimony Processing for Critical Defense needs for United States,"Fairbanks, Alaska",Placeholder,,,,
+"U.S. Antimony Corporation (USAC)
+",47.548075,-115.59168,"Domestic Antimony Processing for Critical Defense needs for United States
+","Thompson Falls, Montana (processing); has restarted mining operations at its property holdings located on Stibnite Hill, Thompson Falls, Montana.",Placeholder,,,,

@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schema/map.schema.json",
+  "schemaVersion": 1,
+  "type": "narrative",
+  "title": "Example narrative",
+  "panel": "overlay",
+  "basemap": "mapbox://styles/sophiemonkcw/cmx75jzs800f101s80v80eo0g",
+  "view": { "center": [-98, 45], "zoom": 2.6, "projection": "mercator" },
+
+  "sources": {
+    "projects": {
+      "file": "../mines-to-missiles/data.csv",
+      "columns": { "lat": "y", "lng": "x" },
+      "multiValue": ["Mineral / Material (categories)", "Project Type (list)", "Status (categories)"],
+      "rename": {
+        "Location Accurary": "accuracy",
+        "Status (categories)": "status",
+        "Mineral / Material (categories)": "minerals",
+        "Project Type (list)": "type"
+      }
+    },
+    "sovereign-nations": { "file": "../mines-to-missiles/sovereign-nations.geojson" },
+    "data-3": { "file": "test.geojson" }
+  },
+
+  "layers": [
+    {
+      "id": "civ-prod",
+      "kind": "style",
+      "styleLayers": ["civ-prod"],
+      "visible": false,
+      "style": { "color": "pink" },
+      "legend": "Civilian Production"
+    },
+    {
+      "id": "nations",
+      "source": "sovereign-nations",
+      "kind": "fill",
+      "visible": false,
+      "style": { "color": "green-2", "opacity": 0.5 },
+      "legend": "Domestic sovereign nations"
+    },
+    {
+      "id": "projects",
+      "source": "projects",
+      "kind": "marker",
+      "colorBy": {
+        "field": "type",
+        "map": {
+          "Mining Site": "blue",
+          "Processing/Refining": "green-1",
+          "Production/Manufacturing": "yellow",
+          "Research": "pink"
+        },
+        "default": "mid-grey"
+      },
+      "variantBy": { "field": "accuracy", "hollow": ["Placeholder", "Indicative"], "label": "Approximate location" },
+      "legend": true
+    },
+    { "id": "Test geojson", "kind": "line", "source": "data-3", "style": { "color": "black" } }
+  ],
+
+  "popup": {
+    "mode": "tooltip",
+    "title": "{Project Name}",
+    "subtitle": "{Company}",
+    "fields": [
+      { "label": "Location", "value": "{Project Location}" },
+      { "label": "Minerals", "value": "{minerals}" },
+      { "label": "Status", "value": "{status}" }
+    ]
+  },
+
+  "steps": [
+    {
+      "id": "overview",
+      "title": "61 projects",
+      "body": "This is an example narrative built from the Mines to Missiles data. Each step moves the map, and can show or hide layers and highlight features.\n\nScroll, or use the arrow keys, to move between steps.",
+      "camera": { "center": [-76.5369, 37.5228], "zoom": 6.89 },
+      "layers": { "hide": ["Test geojson"] }
+    },
+    {
+      "id": "step-8",
+      "title": "Test custom geojson",
+      "camera": { "center": [-98.7578, 38.9244], "zoom": 3.82 },
+      "date": "December 2026",
+      "body": "This is some GeoJSON that i drew on https://geojson.io",
+      "image": { "alt": "", "src": "images/mining.jpg", "credit": "Found on google" },
+      "layers": { "show": ["projects", "Test geojson"] }
+    },
+    {
+      "id": "mining-sites",
+      "title": "Mining sites",
+      "body": "18 of the projects are recorded as **mining sites**. The rest are highlighted out.",
+      "camera": { "center": [-110, 50], "zoom": 2.8 },
+      "highlight": { "layer": "projects", "field": "type", "values": ["Mining Site"] }
+    },
+    {
+      "id": "rare-earths",
+      "title": "Rare earths",
+      "date": "January 2026",
+      "body": "18 projects list rare earths among their minerals, the most of any material in the dataset. **Most** are _processing_ or manufacturing sites in the southern and eastern US. \n",
+      "camera": { "center": [-90, 36], "zoom": 3.6 },
+      "highlight": { "layer": "projects", "field": "minerals", "values": ["Rare Earths"] }
+    },
+    {
+      "id": "alaska",
+      "title": "Alaska",
+      "body": "Five projects are in Alaska, including two antimony sites linked to the Estelle Project.\n\nImages can also go inside the text:\n\n![Example placeholder image](images/alaska.jpg)\n\nText can continue after the image.",
+      "camera": { "center": [-155, 64], "zoom": 4, "duration": 3000 }
+    },
+    {
+      "id": "sovereign-nations",
+      "title": "Domestic sovereign nations",
+      "body": "Steps can switch layers on. This one shows the domestic sovereign nations layer, which stays on for later steps until a step hides it.",
+      "camera": { "center": [-108, 40], "zoom": 3.6 },
+      "layers": { "show": ["nations"] }
+    },
+    {
+      "id": "nations-highlight",
+      "title": "Highlighting shapes by id",
+      "body": "Shapes can be highlighted by id. This file has no ids or properties of its own, so the id is each shape's position in the file. These are shapes 330 and 305.",
+      "camera": { "center": [-110, 37.5], "zoom": 5.2 },
+      "highlight": { "layer": "nations", "ids": [330, 305] }
+    },
+    {
+      "id": "style-layer",
+      "title": "A layer from the Mapbox style",
+      "body": "Steps can also show and hide layers that live in the Mapbox Studio style. This step turns on **civ-prod**, whose sites are in the UK, and hides the sovereign nations again.",
+      "camera": { "center": [-4.4, 54.6], "zoom": 5.6, "duration": 4000 },
+      "layers": { "show": ["civ-prod"], "hide": ["nations"] }
+    }
+  ],
+
+  "panelColors": { "background": "light-grey" }
+}

@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'Unica-77';
+  src: url('./fonts/Unica77LLWeb-Bold.woff2') format('woff2');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Unica-77-Mono';
+  src: url('./fonts/Unica77MonoLowLLWeb-Regular.woff2') format('woff2');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Lyon-Web';
+  src: url('./fonts/LyonText-RegularNo2-Web.woff2') format('woff2');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Lyon-Web';
+  src: url('./fonts/LyonText-RegularNo2Italic-Web.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Lyon-Web';
+  src: url('./fonts/LyonText-Semibold-Web.woff2') format('woff2');
+  font-weight: 500;
+}
+
+.cw-theme-tsp {
+  --font-sans: 'Lyon-Web', serif;
+  --font-mono: 'Unica-77-Mono', ui-monospace, monospace;
+  --font-heading: 'Unica-77', sans-serif;
+  --weight-body: 400;
+  --weight-heading: 600;
+  --weight-mono: 400;
+  --weight-strong: 600;
+  --text: #000000;
+  --muted: #737373;
+  --rule: #e7e5e4;
+  --link: #388dff;
+  --panel-full-bg: #f5f5f4;
+}

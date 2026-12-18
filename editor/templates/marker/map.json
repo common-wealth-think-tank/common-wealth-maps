@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/map.schema.json",
+  "schemaVersion": 1,
+  "type": "marker",
+  "title": "New map",
+  "basemap": "mapbox://styles/sophiemonkcw/cmx75jzs800f101s80v80eo0g",
+  "view": {
+    "center": [
+      0,
+      30
+    ],
+    "zoom": 1.5,
+    "projection": "mercator"
+  },
+  "sources": {},
+  "layers": []
+}

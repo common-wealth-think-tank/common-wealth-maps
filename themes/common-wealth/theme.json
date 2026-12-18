@@ -1,0 +1,17 @@
+{
+  "name": "Common Wealth",
+  "colors": {
+    "black": "#333333",
+    "mid-grey": "#777777",
+    "light-grey": "#F5F5F5",
+    "green-1": "#00C0A3",
+    "green-2": "#A0ECD0",
+    "green-3": "#E4F9F4",
+    "purple-1": "#9CA4FC",
+    "purple-2": "#BFC4FD",
+    "purple-3": "#E1E4FE",
+    "yellow": "#EBEB82",
+    "pink": "#FFA69E",
+    "blue": "#0E435C"
+  }
+}

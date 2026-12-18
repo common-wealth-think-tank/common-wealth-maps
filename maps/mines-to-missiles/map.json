@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/map.schema.json",
+  "schemaVersion": 1,
+  "type": "marker",
+  "title": "From Mines to Missiles",
+  "basemap": "mapbox://styles/sophiemonkcw/cmx75jzs800f101s80v80eo0g",
+  "view": { "center": [-88.1745, 38.8317], "zoom": 5.77, "projection": "mercator" },
+
+  "sources": {
+    "projects": {
+      "file": "data.csv",
+      "columns": { "lat": "y", "lng": "x" },
+      "multiValue": ["Mineral / Material (categories)", "Project Type (list)", "Status (categories)"],
+      "rename": {
+        "Location Accurary": "accuracy",
+        "Status (categories)": "status",
+        "Mineral / Material (categories)": "minerals",
+        "Project Type (list)": "type"
+      }
+    },
+    "sovereign-nations": { "file": "sovereign-nations.geojson" }
+  },
+
+  "layers": [
+    {
+      "id": "nations",
+      "source": "sovereign-nations",
+      "kind": "fill",
+      "style": { "color": "green-2", "opacity": 0.5 },
+      "legend": "Domestic sovereign nations"
+    },
+    {
+      "id": "Projects",
+      "source": "projects",
+      "kind": "marker",
+      "colorBy": {
+        "field": "type",
+        "map": {
+          "Mining Site": "blue",
+          "Processing/Refining": "green-1",
+          "Production/Manufacturing": "yellow",
+          "Research": "pink"
+        },
+        "default": "mid-grey"
+      },
+      "variantBy": { "field": "accuracy", "hollow": ["Placeholder", "Indicative"], "label": "Approximate location" },
+      "legend": true,
+      "filterable": [{ "field": "status", "display": "tags" }]
+    }
+  ],
+
+  "popup": {
+    "mode": "tooltip",
+    "title": "{Project Name}",
+    "subtitle": "{Company}",
+    "fields": [
+      { "label": "Location", "value": "{Project Location}" },
+      { "label": "Type", "value": "{type}" },
+      { "label": "Minerals", "value": "{minerals}" },
+      { "label": "Status", "value": "{status}" },
+      { "label": "Location accuracy", "value": "{accuracy}" }
+    ]
+  },
+
+  "showTitle": true,
+  "description": "Lorem ipsum dolor sit amet, *consectetur adipisicing* elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+}
