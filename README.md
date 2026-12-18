@@ -4,15 +4,29 @@ Each map is a folder in `maps/`, published at `/<folder-name>/`.
 
 ## Setup
 
-```
-npm install
-cp .env.example .env   # add your Mapbox public token
-npm run dev
-```
+1. Install the dependencies:
 
-Open http://localhost:5173/ for the list of maps, or http://localhost:5173/editor/ to create and edit them. The editor saves to `maps/` and is never part of the published site.
+   ```
+   npm install
+   ```
 
-The Mapbox token ends up in the published JavaScript, so restrict it to your domains in your Mapbox account.
+2. Add your Mapbox token. Copy `.env.example` to a new file called `.env`:
+
+   ```
+   cp .env.example .env
+   ```
+
+   Then open `.env` and paste your Mapbox public token (it starts with `pk.`) after the `=`. You'll find it under Tokens in your Mapbox account. `.env` stays on your computer and is never committed.
+
+3. Start the site:
+
+   ```
+   npm run dev
+   ```
+
+   Open http://localhost:5173/ for the list of maps, or http://localhost:5173/editor/ to create and edit them. The editor saves to `maps/` and is never part of the published site.
+
+The token ends up in the published JavaScript, so restrict it to your domains in your Mapbox account.
 
 ## Publishing
 
